@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../TextEditorTesting/TextEditorTesting.csproj" />
+  <Project Path="TextEditor.csproj" />
+</Solution>
